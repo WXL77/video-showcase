@@ -1,0 +1,1 @@
+{"id": "VACE_WalkStopPreview_E3", "channels": {"target": "source", "white_model": "derived", "capsule": "derived", "depth_display": "derived", "skeleton_2d": "source"}, "frames": 29, "fps": 16.0, "missing_fit": [2, 5, 9]}

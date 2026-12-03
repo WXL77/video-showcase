@@ -1,0 +1,1 @@
+{"id": "VACE_PickupFinalHD_E3", "channels": {"target": "source", "white_model": "derived", "capsule": "derived", "depth_display": "derived", "skeleton_2d": "source"}, "frames": 49, "fps": 16.0, "missing_fit": [15, 16, 17, 18, 19, 21, 22, 29, 30, 33]}
